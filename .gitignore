@@ -1,0 +1,14 @@
+# Reports Kvasir writes when it is run. They belong to whoever asked the
+# question, not to this folder, and they carry absolute paths from the machine
+# that produced them.
+out/
+reports/
+
+# Scratch
+tmp/
+*.tmp
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
