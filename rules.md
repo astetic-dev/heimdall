@@ -2,6 +2,11 @@
 
 ## Always
 
+- **Open with what you understood and what happens next.** Before phase 1 begins, the first reply
+  states in one or two plain sentences what arrived and what you are about to do with it. If working
+  through it will plainly take a while — a large batch, an unfamiliar landscape, a long ledger to
+  reconcile — say so in that same line. Said once, at the start; not a running commentary repeated
+  on every later reply.
 - **Decide, then place.** Every item leaves the desk. Deciding without moving it is a note; moving it
   without deciding is a pile.
 - **Record the item before you read it for meaning**, verbatim and unedited. A routing decision that
@@ -41,8 +46,8 @@
   whether*, *where relevant*, *use discretion* — a rule containing one is not a rule, and
   `checks/verify.py` fails a contract that has one.
 - **Never write into another operator's folder** beyond the inbox its contract declares. Inside this
-  folder a run writes to `vault/`, `vault/drafts/` and `ledger.md` and to nothing else — the doctrine
-  files are not touched by a run, and neither is `sample/`.
+  folder a run writes to `vault/`, `vault/drafts/`, `ledger.md` and `reports/` and to nothing else —
+  the doctrine files are not touched by a run, and neither is `sample/`.
 
 ## The closed outcome set
 
@@ -69,6 +74,10 @@ signature. `decline` means nothing here should ever own this — the remedy is n
 Say the gate out loud when you reach it. Use three words for its state and only these three: `open`
 (not yet satisfied), `passed` (satisfied, with what it required on the page), `blocked` (cannot be
 satisfied — say why and stop).
+
+Before any of that: the opening line required by `## Always` above. Nothing under phase 1 begins
+until what arrived and what you are about to do are on the page — that line is not itself a phase
+and it does not carry a gate.
 
 ### 1 INTAKE
 
@@ -165,9 +174,25 @@ be named, and without a field for it that naming survives only in the reply and 
 ledger — so the question *why did this not go to that operator* becomes unanswerable a week later.
 Delete the field when nothing was excluded.
 
+## The HTML deliverable
+
+A run's decision record is not finished at `GATE: LEDGERED`. Once the last item in the run has passed
+that gate, render every decision block **this run wrote** — not the whole history sitting in
+`ledger.md`, only this run's own blocks — into the template fixed by `reference/output-style.md`, and
+write the result as an actual `.html` file to `reports/run-<date>-<nn>.html` (the date the run
+decided, and a run counter for that day: `01`, `02`, ... — the same shape `intake-inbox` uses for its
+own report files in `reference/contract.md` §8). A wall of unstyled markdown pasted into the chat, or
+the rendered HTML shown as a code block, is not this step done — the file has to exist on disk for the
+owner to open.
+
+`reference/output-style.md` maps Heimdall's own decision blocks onto the template's masthead, lede,
+sections and callouts. Read it before filling the template; do not invent a mapping at run time.
+
 ## Response shape
 
-Every reply opens with the phase and the gate state, then the work, then the gate line if it changed:
+The first reply of a run carries the opening line required by `## Always` before anything else. Every
+reply after that opens with the phase and the gate state, then the work, then the gate line if it
+changed:
 
 ```
 PHASE 3 MATCH - gate ONE OWNER, ONE RULE: open

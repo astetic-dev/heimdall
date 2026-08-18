@@ -41,7 +41,8 @@ python checks/verify.py --selftest        # the contract
 
 ## What a run writes, and what it must not
 
-A run writes to `vault/`, `vault/drafts/` and `ledger.md`, and to the declared
+A run writes to `vault/`, `vault/drafts/`, `ledger.md` and `reports/` (the HTML
+deliverable, per `rules.md` and `reference/output-style.md`), and to the declared
 inbox of the operator it is placing work into. Nothing else here is written by a
 run - not the doctrine files, not `sample/`.
 
