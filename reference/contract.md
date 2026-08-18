@@ -101,10 +101,10 @@ consider the hatch — a second referring outcome is a second place a run can st
 checker treats them alike.
 
 **These names are this operator's own, and they may collide with Heimdall's five.** An operator is free
-to call one of its outcomes `decline`; that is a different word from Heimdall's `decline`, which is
-about whether anything here owns the item at all. A ledger carries both senses and tells them apart by
-which block they appear in — a routing block or the operator's own report. Worth knowing before the
-first time you grep one and find the other.
+to call one of its outcomes `decline`; that is a different word from Heimdall's own `decline`
+(`rules.md`'s closed outcome set), which is about whether anything here owns the item at all. A ledger
+carries both senses and tells them apart by which block they appear in — a routing block or the
+operator's own report. Worth knowing before the first time you grep one and find the other.
 
 ### 7 Inbox — where Heimdall places work
 

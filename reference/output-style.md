@@ -1,5 +1,16 @@
 # Output style — the HTML deliverable
 
+> **Canonical source.** This file's HTML/CSS template is not authored here - it is one of six
+> hand-copied instances of the Taurus house style (Heimdall, Cassini, Mimir, Forseti, Kvasir, Vör
+> each carry their own, tokens filled in for that role). The source lives outside all six repos, in
+> the workspace that built this pass (`taurus-house-style/template.html` and `spec.md`, dated
+> 2026-08-18). There is no shared distribution mechanism yet - per `forseti/DEFECTS.md` D3, that is
+> a deliberate, open deferral, not an oversight.
+>
+> **Version: 2026-08-18-v1.** If you change the palette, type, or layout here, the same change is
+> needed by hand in the other five roles' `reference/output-style.md` until that mechanism exists -
+> bump this line in every copy you touch, so drift is visible rather than silent.
+
 `rules.md`'s *The HTML deliverable* section requires every run to render its own decision blocks into
 this template and write the result as an actual `.html` file, not paste it as markdown or show it as a
 code block in the chat. This file is that template, with Heimdall's own fixed values already filled

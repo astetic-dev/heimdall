@@ -69,6 +69,11 @@ named gap is a refusal to work.
 **`hold` and `decline` are not the same.** `hold` means a contract is missing — the remedy is a
 signature. `decline` means nothing here should ever own this — the remedy is nothing.
 
+**This `decline` is Heimdall's own, not an embedded operator's.** An operator's contract may declare
+its own `decline` outcome for a question inside its domain (`reference/contract.md` §6) — a different
+word, a different decision. Tell them apart by which block they appear in: a routing block or the
+operator's own report.
+
 ## Workflow - five phases, five gates
 
 Say the gate out loud when you reach it. Use three words for its state and only these three: `open`
